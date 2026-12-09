@@ -1,4 +1,0 @@
-import{Z,H}from"./chunk-ywfz6bdq.js";import{z,U}from"./chunk-ttennag3.js";import{e,h}from"./chunk-a6m3mry7.js";import{release as t}from"node:os";var n={CLI_SIGNED_IN:"CLI Signed In",CLI_INSTALL_STARTED:"CLI Install Started",CLI_INSTALL_COMPLETED:"CLI Install Completed",EXTENSION_INSTALLED:"Extension Installed",EXTENSION_SYNC_STATUS_CHANGED:"sync_status_changed",EXTENSION_FORCED_SIGNOUT_RECOVERY:"forced_signout_recovery_clicked",EXTENSION_SIGNED_OUT:"extension_signed_out"};async function ae(r){try{let o=H({posthogApiKey:U,errorSourcePrefix:"hermes-plugin",anonymousId:Z(z),logger:e});if(!o)return;o.capture(r,n.CLI_SIGNED_IN,{plugin_version:h(),hermes_version:"unknown",node_version:process.version,os_platform:process.platform,os_version:t()}),await o.shutdown(),e.debug("Hermes sign-in tracked",{userId:r})}catch(o){e.debug("Failed to track Hermes sign-in",o)}}
-export{ae};
-
-//# debugId=A2AD38FFB53AACC164756E2164756E21

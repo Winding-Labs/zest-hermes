@@ -1,4 +1,4 @@
 #!/usr/bin/env node
-import{s,g,e}from"../chunk-a6m3mry7.js";import"../chunk-xm17pac5.js";import"../chunk-ttennag3.js";import{st}from"../chunk-q6gxdc8z.js";var n=st({loadSettings:s,saveSettings:g,logger:e,enableCommand:"/zest_enable"});n();
+import{o,g,e}from"../chunk-ezp0etmq.js";import"../chunk-kf53p01a.js";import"../chunk-e791b1s8.js";import{it}from"../chunk-xjv7cka6.js";var n=it({loadSettings:o,saveSettings:g,logger:e,enableCommand:"/zest_enable"});n();
 
-//# debugId=24092A0FF1F6C5B664756E2164756E21
+//# debugId=3AD9B14BD929E0C664756E2164756E21

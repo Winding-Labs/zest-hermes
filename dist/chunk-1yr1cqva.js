@@ -1,4 +1,0 @@
-import{e,r,Fe,Oe,Me,De}from"./chunk-a6m3mry7.js";function o(t){async function s(){try{let a=new Date().toISOString(),i=t.getLastSeenStandupCreatedAt(),n=i?Date.parse(i):Number.NaN;if(Number.isNaN(n)){await t.setLastSeenStandupCreatedAt(a);return}if(!await t.zest.standupSince(new Date(n)))return;if(t.shouldShowStandupRefreshed())await t.writeStandupNotification(t.message,{updateRefreshedThrottle:!0}),t.logger.info("Standup poll: notification shown");else t.logger.debug("Standup poll: notification skipped (throttled)");await t.setLastSeenStandupCreatedAt(a)}catch(a){t.logger.error("Failed to check standup completed notification",a)}}return{checkStandupCompletedNotification:s}}var{checkStandupCompletedNotification:be}=o({logger:e,zest:r,message:`Your standup is ready at ${r.webUrl("/app")}`,shouldShowStandupRefreshed:Oe,getLastSeenStandupCreatedAt:Me,setLastSeenStandupCreatedAt:De,writeStandupNotification:Fe});
-export{be};
-
-//# debugId=B9C0C4DE43A11A9864756E2164756E21

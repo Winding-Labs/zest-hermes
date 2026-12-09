@@ -1,4 +1,4 @@
 #!/usr/bin/env node
-import"../chunk-xm17pac5.js";import"../chunk-ttennag3.js";import{A,c}from"../chunk-a6m3mry7.js";import{E}from"../chunk-fb39xxyt.js";await A.checkIn({trigger:"session_start",host_version:E("host-version"),host_surface:E("host-surface")});await c();
+import"../chunk-kf53p01a.js";import"../chunk-e791b1s8.js";import{k,d}from"../chunk-ezp0etmq.js";import{P}from"../chunk-2gv10v56.js";await k.checkIn({trigger:"session_start",host_version:P("host-version"),host_surface:P("host-surface")});await d();
 
-//# debugId=F38DF12DAD9F663964756E2164756E21
+//# debugId=59CC384FBB04E4AC64756E2164756E21

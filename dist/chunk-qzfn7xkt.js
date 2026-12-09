@@ -1,0 +1,4 @@
+import{c}from"./chunk-e791b1s8.js";import{e}from"./chunk-ezp0etmq.js";import{mkdir as i,readFile as t,writeFile as a}from"node:fs/promises";import{dirname as d,join as g}from"node:path";var ge=g(c,"ignored-sessions.json");async function f(){try{let r=await t(ge,"utf-8"),n=JSON.parse(r);if(!Array.isArray(n))return e.warn("ignored_sessions_invalid_format",{expected:"array"}),new Set;return new Set(n.filter((o)=>typeof o==="string"))}catch(r){if(r.code!=="ENOENT")e.warn("ignored_sessions_load_failed",r);return new Set}}async function s(r){await i(d(ge),{recursive:!0}),await a(ge,JSON.stringify([...r],null,2),"utf-8")}async function he(r){return(await f()).has(r)}async function me(r){let n=await f();if(n.has(r))return!1;return n.add(r),await s(n),!0}async function _e(r){let n=await f();if(!n.has(r))return!1;return n.delete(r),await s(n),!0}
+export{ge,f,he,me,_e};
+
+//# debugId=EED9AAF1AFE7C1FB64756E2164756E21
